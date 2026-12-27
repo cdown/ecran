@@ -3,7 +3,6 @@ name = "ecran"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
-publish = false
 description = "Query Windows displays, modes and HDR from safe Rust"
 documentation = "https://docs.rs/ecran"
 readme = "README.md"
