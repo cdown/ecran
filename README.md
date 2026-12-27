@@ -57,7 +57,7 @@ display, enable the `hdr` feature in `Cargo.toml`.
 
 ```toml
 [dependencies]
-ecran = { version = "0.1", features = ["hdr"] }
+ecran = { version = "0.2", features = ["hdr"] }
 ```
 
 `display.hdr()` returns `Ok(None)` if HDR is off and an error if Windows
